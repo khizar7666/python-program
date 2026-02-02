@@ -1,0 +1,8 @@
+py.program
+print("-" * 33)
+print("| {0:<5} | {1:<10} | {2:<5} |".format("roll", "name", "marks"))
+print("-" * 33)
+print("| {0:<5} | {1:<10} | {2:<5} |".format(1, "Khizar", 88))
+print("-" * 33)
+print("| {0:<5} | {1:<10} | {2:<5} |".format(2, "Maaz", 77))
+print("-" * 33)
